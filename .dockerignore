@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Vector DB (if auto-generated)
+vectorstores/
+
+# Data files (optional – depends on project)
+data/
